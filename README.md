@@ -4,6 +4,8 @@ A running log of what I'm learning on the road **Data Engineer → Data Scientis
 
 **Updated**: Weekly | **Current Focus**: dbt Fundamentals · PL-300 (Power BI Data Analyst) | **Target markets**: 🇦🇺 Australia · 🇻🇳 Vietnam · 🇸🇬 Singapore
 
+**Timeline**: [TIMELINE.md](TIMELINE.md) says what to do when: data engineering first, then a full switch to ML research in July 2027, aiming for an AI/ML PhD (applications due ~Dec 2028)
+
 **Already learned**: ✅ SQL · ✅ Python (pandas, NumPy) · ✅ Power BI (basic) · ✅ Looker Studio (basic) · ✅ Git (basic)
 
 **Legend**: ✅ Done · ⏳ In progress · ⬜ Not started · **DE** Data Engineer · **DS** Data Scientist · **MLE** ML Engineer
@@ -331,16 +333,26 @@ A running log of what I'm learning on the road **Data Engineer → Data Scientis
 ||[LangChain & LangGraph AI Engineer: Agents, Agentic RAG & MCP (Eden Marco)](https://www.udemy.com/course/langchain/)|20.5h|⬜|
 |Cert|[Microsoft AI-102: Azure AI Engineer](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-engineer/) (Azure OpenAI shops)||⬜|
 
-### Research (optional)
+### Research
 
-**Used in:** research-scientist roles
+**Used in:** PhD · research-scientist roles | **Timeline:** [Phase 2 onwards](TIMELINE.md#phase-2-the-switch-to-ml-and-research-jul-2027--feb-2028)
 
+- [ ] Neural networks from scratch: backprop, language models, Transformers
 - [ ] Reproduce one paper end to end
+- [ ] Contribute to an open-source research tool
+- [ ] Join a community research project
 - [ ] Distributed training basics
 
 |Format|Resource|Length|Progress|
 |---|---|---|---|
+|Course|[Neural Networks: Zero to Hero (Karpathy, free)](https://karpathy.ai/zero-to-hero.html)||⬜|
+||[Mathematics for Machine Learning (free book)](https://mml-book.github.io/)||⬜|
+||[Dive into Deep Learning (free book, with code)](https://d2l.ai/)||⬜|
 |Project|[nanoGPT: train and fine-tune a GPT from scratch](https://github.com/karpathy/nanoGPT)||⬜|
+||[EleutherAI lm-evaluation-harness (open source, good first contributions)](https://github.com/EleutherAI/lm-evaluation-harness)||⬜|
+|Community|[Cohere Labs Open Science Community (apply online)](https://cohere.com/research)||⬜|
+||[EleutherAI (open Discord, community research)](https://www.eleuther.ai/)||⬜|
+||[Kaggle Playground Series (monthly practice competitions)](https://www.kaggle.com/competitions)||⬜|
 
 ---
 
