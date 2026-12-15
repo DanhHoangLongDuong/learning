@@ -1,412 +1,327 @@
-# learning
+## Data engineering and analytics
 
-A running log of what I'm learning on the road **Data Engineer → Data Scientist → ML Engineer**: strong fundamentals first, then adjacent skills, built up [every day](https://jamesclear.com/continuous-improvement).
+- [x] SQL
+- [x] Power BI (basic)
+- [x] Looker Studio (basic)
+- [ ] [dbt Fundamentals](https://learn.getdbt.com/learn/course/dbt-fundamentals)
 
-**Updated**: Weekly | **Current Focus**: dbt Fundamentals · PL-300 (Power BI Data Analyst) | **Target markets**: 🇦🇺 Australia · 🇻🇳 Vietnam · 🇸🇬 Singapore
+## Code and tools
 
-**Timeline**: [TIMELINE.md](TIMELINE.md) says what to do when: data engineering first, then a full switch to ML research in July 2027, aiming for an AI/ML PhD (applications due ~Dec 2028)
+- [x] Python
+- [x] pandas — [pandas Tutorials](https://pandas.pydata.org/docs/getting_started/intro_tutorials/)
+- [x] NumPy — [NumPy Quickstart](https://numpy.org/doc/stable/user/quickstart.html)
+- [x] Git basics — [MIT Missing Semester: Git](https://missing.csail.mit.edu/2020/version-control/)
+- [ ] Linux shell and scripting — [MIT Missing Semester](https://missing.csail.mit.edu/)
+- [ ] Python environments and dependencies — [Python Virtual Environments and Packages](https://docs.python.org/3/tutorial/venv.html)
+- [ ] Python testing — [pytest Getting Started](https://docs.pytest.org/en/stable/getting-started.html)
 
-**Already learned**: ✅ SQL · ✅ Python (pandas, NumPy) · ✅ Power BI (basic) · ✅ Looker Studio (basic) · ✅ Git (basic)
+## Maths and statistics
 
-**Legend**: ✅ Done · ⏳ In progress · ⬜ Not started · **DE** Data Engineer · **DS** Data Scientist · **MLE** ML Engineer
+- [ ] Linear algebra — [MIT 18.06](https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/)
+- [ ] [Mathematics for Machine Learning and Data Science](https://www.coursera.org/specializations/mathematics-for-machine-learning-and-data-science)
+- [ ] Probability — [Harvard Stat 110](https://stat110.hsites.harvard.edu/)
+- [ ] Experimental design — [Penn State STAT 503](https://online.stat.psu.edu/stat503/)
 
-**Resources**: only hands-on courses. **Official** means the tool's own course or tutorial. **Udemy** means the most-rated hands-on course for that tool. **Course** means a widely recommended free or paid program with labs or projects.
+## Machine learning
 
-## Contents
+- [ ] [Machine Learning Specialization](https://www.coursera.org/specializations/machine-learning-introduction)
+- [ ] Feature engineering and data leakage prevention — [Kaggle Intermediate Machine Learning](https://www.kaggle.com/learn/intermediate-machine-learning)
+- [ ] Model evaluation and cross-validation — [scikit-learn MOOC](https://inria.github.io/scikit-learn-mooc/)
+- [ ] Clustering and dimensionality reduction — [scikit-learn Unsupervised Learning](https://scikit-learn.org/stable/unsupervised_learning.html)
 
-- [dbt Fundamentals](#dbt-fundamentals)
-- [PL-300: Power BI Data Analyst](#pl-300-power-bi-data-analyst)
-- [Data Engineering](#data-engineering)
-- [Data Science](#data-science)
-- [ML Engineering](#ml-engineering)
-- [Infrastructure & Cloud](#infrastructure--cloud)
+## Research skills
 
----
+- [ ] Research paper reading — [How to Read a Paper](https://web.stanford.edu/class/ee384m/Handouts/HowtoReadPaper.pdf)
+- [ ] Reference management — [Zotero Quick Start Guide](https://www.zotero.org/support/quick_start_guide)
+- [ ] LaTeX — [Learn LaTeX in 30 Minutes](https://www.overleaf.com/learn/latex/Learn_LaTeX_in_30_minutes)
+- [ ] Scientific writing — [Stanford Writing in the Sciences](https://www.coursera.org/learn/sciwrite)
 
-## dbt Fundamentals
+## Deep learning
 
-> Builds on: SQL ✅ · Git ✅
+- [ ] Neural networks and backpropagation — [Neural Networks: Zero to Hero](https://karpathy.ai/zero-to-hero.html)
+- [ ] PyTorch training and evaluation — [Learn the Basics](https://pytorch.org/tutorials/beginner/basics/intro.html)
+- [ ] Deep learning optimisation — [Dive into Deep Learning](https://d2l.ai/)
 
-- [ ] Models, `ref`, materializations
-- [ ] Layers: staging → intermediate → marts
-- [ ] Sources and freshness
-- [ ] Data tests (generic and singular), documentation
-- [ ] Macros and Jinja, packages
-- [ ] Incremental models, snapshots
-- [ ] Deployment: environments and jobs
+## ML experiments and systems
 
-|Format|Resource|Length|Progress|
-|---|---|---|---|
-|Official|[dbt Fundamentals](https://learn.getdbt.com/learn/course/dbt-fundamentals)|~5h|⏳|
-||[dbt Learn catalog: Jinja & Macros, Advanced Testing, Refactoring SQL](https://learn.getdbt.com/catalog)||⬜|
-|Udemy|[The Complete dbt Bootcamp: Zero to Hero + Certification Prep](https://www.udemy.com/course/complete-dbt-data-build-tool-bootcamp-zero-to-hero-learn-dbt/)|13h|⬜|
-|Cert|[dbt Certified Developer](https://www.getdbt.com/certifications/analytics-engineer-certification-exam)||⬜|
+- [ ] Reproducible ML experiments — [PyTorch Reproducibility](https://docs.pytorch.org/docs/stable/notes/randomness.html)
+- [ ] Experiment tracking — [Weights & Biases Quickstart](https://docs.wandb.ai/quickstart/)
+- [ ] Data-centric AI — [Introduction to Data-Centric AI](https://dcai.csail.mit.edu/)
+- [ ] ML systems — [Full Stack Deep Learning](https://fullstackdeeplearning.com/course/2022/)
 
-|dbt Fundamentals module|Progress|
-|---|---|
-|Welcome & who is an analytics engineer|⬜|
-|Set up dbt (warehouse + repo connection)|⬜|
-|Models (`ref`, materializations, staging → marts)|⬜|
-|Sources (`source`, freshness)|⬜|
-|Data tests (generic + singular)|⬜|
-|Documentation (`description`, `dbt docs`)|⬜|
-|Deployment (environments, jobs)|⬜|
-|Final assessment|⬜|
+## Large language models
 
----
+- [ ] Transformers, tokenisation and fine-tuning — [Hugging Face LLM Course](https://huggingface.co/learn/llm-course)
 
-## PL-300: Power BI Data Analyst
+## Certificates and badges
 
-> Builds on: Power BI (basic) ✅ · Looker Studio (basic) ✅ · SQL ✅
+- [ ] AI evaluation badge — [OpenAI Academy: Evaluate AI Applications](https://help.openai.com/en/articles/20001270-openai-academy-courses)
+- [ ] Retrieval-augmented generation badge — [OpenAI Academy: Build with Retrieval-Augmented Generation](https://help.openai.com/en/articles/20001270-openai-academy-courses)
+- [ ] Fundamentals of Agents certificate — [Hugging Face Agents Course, Unit 1](https://huggingface.co/learn/agents-course/unit1/introduction)
+- [ ] Claude 101 completion certificate — [Anthropic Claude 101](https://anthropic.skilljar.com/claude-101)
+- [ ] [dbt Certified Developer](https://www.getdbt.com/certifications/analytics-engineer-certification-exam)
+- [ ] [Microsoft Certified: Power BI Data Analyst Associate (PL-300)](https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/)
+- [ ] [SnowPro Core](https://learn.snowflake.com/en/certifications/snowpro-core/)
+- [ ] [Databricks Data Engineer Associate](https://www.databricks.com/learn/certification/data-engineer-associate)
+- [ ] [Microsoft AI-102: Azure AI Engineer (retired)](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-engineer/)
+- [ ] [AWS Certified Data Engineer – Associate](https://aws.amazon.com/certification/certified-data-engineer-associate/)
+- [ ] [Microsoft DP-700: Fabric Data Engineer](https://learn.microsoft.com/en-us/credentials/certifications/fabric-data-engineer-associate/)
+- [ ] [AWS Certified Machine Learning Engineer – Associate](https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/)
+- [ ] [Google Cloud Professional ML Engineer](https://cloud.google.com/learn/certification/machine-learning-engineer)
+- [ ] [Microsoft AI-103: Azure AI Apps and Agents Developer Associate](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/)
 
-|Format|Resource|Length|Progress|
-|---|---|---|---|
-|Official|[Course PL-300T00: Microsoft Power BI Data Analyst](https://learn.microsoft.com/en-us/training/courses/pl-300t00)||⏳|
-||[PL-300 hands-on lab files (Microsoft Learning, GitHub)](https://github.com/MicrosoftLearning/PL-300-Microsoft-Power-BI-Data-Analyst)||⬜|
-||[PL-300 Study Guide (skills measured)](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-300)||⬜|
-||[Free Practice Assessment](https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications)||⬜|
-|Udemy|[Microsoft Power BI: PL-300 Certification Prep (Maven Analytics)](https://www.udemy.com/course/microsoft-power-bi-certification-da-100-exam-prep/)||⬜|
-|Cert|[Microsoft Certified: Power BI Data Analyst Associate](https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/)|100 min, pass 700|⬜|
+## Research communities and placements
 
-|Exam domain|Weight|Progress|
-|---|---|---|
-|Prepare the data (Power Query, cleaning, profiling)|25–30%|⬜|
-|Model the data (star schema, relationships, DAX, performance)|25–30%|⬜|
-|Visualize and analyze the data (reports, interactivity, AI visuals)|25–30%|⬜|
-|Manage and secure Power BI (workspaces, RLS, refresh, sharing)|15–20%|⬜|
+- [ ] [Cohere Labs Open Science Community application](https://cohere.com/research/open-science/application)
+- [ ] [Cohere Labs Scholars Program](https://cohere.com/research/scholars-program)
+- [ ] [ML Collective](https://mlcollective.org/)
+- [ ] [Google Summer of Code](https://summerofcode.withgoogle.com/)
+- [ ] UTS lab research and honours supervision
+- [ ] [A*STAR SIPGA](https://www.a-star.edu.sg/Scholarships/aga-faqs/faqs-scholarships-sipga)
+- [ ] [AMSI Summer Research Scholarships](https://srs.amsi.org.au/)
 
----
+## Competitions and research challenges
 
-## Data Engineering
+- [ ] [Kaggle Titanic](https://www.kaggle.com/competitions/titanic)
+- [ ] [Kaggle Featured and Research competitions](https://www.kaggle.com/competitions)
+- [ ] [SemEval shared tasks](https://semeval.github.io/)
+- [ ] [ALTA shared task](https://www.alta.asn.au/)
+- [ ] [CLEF labs](https://www.clef-initiative.eu/)
+- [ ] [KDD Cup](https://kdd.org/kdd-cup)
+- [ ] [NeurIPS competitions](https://neurips.cc/)
+- [ ] [ML Reproducibility Challenge (2026 call)](https://neurips.cc/Conferences/2026/CallForReproducibility)
+- [ ] [ARC Prize](https://arcprize.org/)
+- [ ] [AI Mathematical Olympiad](https://aimoprize.com/)
+- [ ] [AIcrowd](https://www.aicrowd.com/)
+- [ ] [DrivenData](https://www.drivendata.org/)
+- [ ] [Zindi](https://zindi.africa/)
 
-> Build reliable batch and streaming pipelines, from raw data to tested, documented, modeled tables. Transformation is covered in [dbt Fundamentals](#dbt-fundamentals).
+## Engineering, analytics and research courses
 
-|Format|Resource|Length|Progress|
-|---|---|---|---|
-|Course|[DataTalksClub: Data Engineering Zoomcamp](https://github.com/DataTalksClub/data-engineering-zoomcamp) (free; homework and a final project cover most categories below)|~9 wks|⬜|
+### Additional dbt courses
+
+- [ ] [dbt Learn catalog](https://learn.getdbt.com/catalog)
+- [ ] [The Complete dbt Bootcamp: Zero to Hero + Certification Prep](https://www.udemy.com/course/complete-dbt-data-build-tool-bootcamp-zero-to-hero-learn-dbt/)
+
+### PL-300: Power BI Data Analyst
+
+- [ ] [Course PL-300T00: Microsoft Power BI Data Analyst](https://learn.microsoft.com/en-us/training/courses/pl-300t00) (in progress) · [PL-300 hands-on lab files (Microsoft Learning, GitHub)](https://github.com/MicrosoftLearning/PL-300-Microsoft-Power-BI-Data-Analyst) · [PL-300 Study Guide (skills measured)](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-300) · [Free Practice Assessment](https://learn.microsoft.com/en-us/credentials/certifications/practice-assessments-for-microsoft-certifications)
+- [ ] [Microsoft Power BI: PL-300 Certification Prep (Maven Analytics)](https://www.udemy.com/course/microsoft-power-bi-certification-da-100-exam-prep/)
+
+### Data Engineering
+
+- [ ] [DataTalksClub: Data Engineering Zoomcamp](https://github.com/DataTalksClub/data-engineering-zoomcamp)
 
 ### Data Modeling & Warehousing
 
-**Used in:** DE · DS | **Tools:** Snowflake, BigQuery, Databricks, Delta Lake, Iceberg, Trino
-
-- [ ] Star schema, facts and dimensions, slowly changing dimensions (SCDs)
-- [ ] Normalization, OLTP vs OLAP
-- [ ] Kimball vs Data Vault
-- [ ] Data lake, warehouse, lakehouse, data mesh
-- [ ] Snowflake: warehouses, stages, time travel, cost control
-- [ ] Databricks / BigQuery basics
-- [ ] Open table formats: Delta Lake, Iceberg; query engines: Trino
-
-|Format|Resource|Length|Progress|
-|---|---|---|---|
-|Official|[Snowflake: Hands-On Essentials (free badges)](https://learn.snowflake.com/)||⬜|
-||[Databricks Academy (free self-paced + Free Edition workspace)](https://www.databricks.com/learn/training/home)||⬜|
-|Udemy|[Data Warehouse – The Ultimate Guide](https://www.udemy.com/course/data-warehouse-the-ultimate-guide/)||⬜|
-||[Snowflake – The Complete Masterclass](https://www.udemy.com/course/snowflake-masterclass/)|18.5h|⬜|
-||[Databricks Certified Data Engineer Associate – Preparation](https://www.udemy.com/course/databricks-certified-data-engineer-associate/)|6h|⬜|
-|Cert|[SnowPro Core](https://learn.snowflake.com/en/certifications/snowpro-core/) (named by AU consultancies)||⬜|
-||[Databricks Data Engineer Associate](https://www.databricks.com/learn/certification/data-engineer-associate) (Spark / lakehouse roles in VN and SG)||⬜|
+- [ ] [Snowflake: Hands-On Essentials (free badges)](https://learn.snowflake.com/)
+- [ ] [Databricks Academy (free self-paced + Free Edition workspace)](https://www.databricks.com/learn/training/home)
+- [ ] [Data Warehouse – The Ultimate Guide](https://www.udemy.com/course/data-warehouse-the-ultimate-guide/)
+- [ ] [Snowflake – The Complete Masterclass](https://www.udemy.com/course/snowflake-masterclass/)
+- [ ] [Databricks Certified Data Engineer Associate – Preparation](https://www.udemy.com/course/databricks-certified-data-engineer-associate/)
 
 ### Databases & Storage
 
-**Used in:** DE · MLE | **Tools:** PostgreSQL, MongoDB, DynamoDB, S3, ADLS, GCS
-
-- [ ] PostgreSQL internals: indexes, transactions, query plans
-- [ ] NoSQL: document and key-value stores (MongoDB / DynamoDB)
-- [ ] Blob storage: S3 / ADLS / GCS, file formats (Parquet, Avro)
-
-|Format|Resource|Length|Progress|
-|---|---|---|---|
-|Official|[PostgreSQL Tutorial](https://www.postgresql.org/docs/current/tutorial.html)||⬜|
-||[MongoDB University (free, with labs)](https://learn.mongodb.com/)||⬜|
+- [ ] [PostgreSQL Tutorial](https://www.postgresql.org/docs/current/tutorial.html)
+- [ ] [MongoDB University (free, with labs)](https://learn.mongodb.com/)
 
 ### Data Ingestion
 
-**Used in:** DE · DS | **Tools:** requests, Scrapy / Playwright, Airbyte, Fivetran, Debezium
-
-- [ ] Pulling from REST APIs: pagination, rate limits, auth
-- [ ] Web scraping
-- [ ] ELT tools: Airbyte / Fivetran
-- [ ] Change data capture (CDC) with Debezium
-- [ ] Batch vs incremental loads
-
-|Format|Resource|Length|Progress|
-|---|---|---|---|
-|Official|[Scrapy Tutorial](https://docs.scrapy.org/en/latest/intro/tutorial.html)||⬜|
-||[Debezium Tutorial](https://debezium.io/documentation/reference/stable/tutorial.html)||⬜|
-|Udemy|[The Complete Hands-on Introduction to Airbyte](https://www.udemy.com/course/the-complete-hands-on-introduction-to-airbyte/)||⬜|
+- [ ] [Scrapy Tutorial](https://docs.scrapy.org/en/latest/intro/tutorial.html)
+- [ ] [Debezium Tutorial](https://debezium.io/documentation/reference/stable/tutorial.html)
+- [ ] [The Complete Hands-on Introduction to Airbyte](https://www.udemy.com/course/the-complete-hands-on-introduction-to-airbyte/)
 
 ### Workflow Orchestration
 
-**Used in:** DE · MLE | **Tools:** Apache Airflow (also Dagster, Prefect)
-
-- [ ] DAGs, operators, sensors
-- [ ] Retries, SLAs, backfills, idempotency
-- [ ] Running dbt from Airflow
-
-|Format|Resource|Length|Progress|
-|---|---|---|---|
-|Official|[Astronomer Academy: Airflow 101 (free)](https://academy.astronomer.io/)||⬜|
-||[Airflow Tutorial](https://airflow.apache.org/docs/apache-airflow/stable/tutorial/fundamentals.html)||⬜|
-|Udemy|[The Complete Hands-On Introduction to Apache Airflow 3](https://www.udemy.com/course/the-complete-hands-on-course-to-master-apache-airflow/)|4.5h|⬜|
+- [ ] [Astronomer Academy: Airflow 101 (free)](https://academy.astronomer.io/)
+- [ ] [Airflow Tutorial](https://airflow.apache.org/docs/apache-airflow/stable/tutorial/fundamentals.html)
+- [ ] [The Complete Hands-On Introduction to Apache Airflow 3](https://www.udemy.com/course/the-complete-hands-on-course-to-master-apache-airflow/)
 
 ### Big Data Processing
 
-**Used in:** DE · MLE | **Tools:** Apache Spark / PySpark, Databricks, Hadoop / Hive
-
-- [ ] DataFrames and Spark SQL
-- [ ] Partitioning, shuffles, join strategies
-- [ ] Reading execution plans, tuning
-- [ ] Hadoop ecosystem basics: HDFS, Hive (common in VN)
-- [ ] Optional: Scala or Java basics for Spark and Kafka
-
-|Format|Resource|Length|Progress|
-|---|---|---|---|
-|Official|[PySpark Getting Started (live notebooks)](https://spark.apache.org/docs/latest/api/python/getting_started/index.html)||⬜|
-|Udemy|[Taming Big Data with Apache Spark 4 and Python – Hands On!](https://www.udemy.com/course/taming-big-data-with-apache-spark-hands-on/)|9h|⬜|
+- [ ] [PySpark Getting Started (live notebooks)](https://spark.apache.org/docs/latest/api/python/getting_started/index.html)
+- [ ] [Taming Big Data with Apache Spark 4 and Python – Hands On!](https://www.udemy.com/course/taming-big-data-with-apache-spark-hands-on/)
 
 ### Streaming
 
-**Used in:** DE | **Tools:** Apache Kafka, Spark Structured Streaming, Flink
-
-- [ ] Kafka: topics, partitions, consumer groups, offsets
-- [ ] Event-driven architecture
-- [ ] Spark Structured Streaming / Flink basics
-
-|Format|Resource|Length|Progress|
-|---|---|---|---|
-|Official|[Confluent Developer: Kafka 101 and more (free, with exercises)](https://developer.confluent.io/courses/)||⬜|
-|Udemy|[Apache Kafka Series – Learn Apache Kafka for Beginners v3](https://www.udemy.com/course/apache-kafka/)||⬜|
+- [ ] [Confluent Developer: Kafka 101 and more (free, with exercises)](https://developer.confluent.io/courses/)
+- [ ] [Apache Kafka Series – Learn Apache Kafka for Beginners v3](https://www.udemy.com/course/apache-kafka/)
 
 ### Data Quality & Governance
 
-**Used in:** DE · DS · MLE | **Tools:** dbt tests, Great Expectations, data catalogs
-
-- [ ] Data tests and validation
-- [ ] Observability: freshness, volume, schema changes
-- [ ] Lineage and catalogs
-- [ ] Privacy and compliance (AU Privacy Act, SG PDPA and MAS rules, VN data rules)
-- [ ] Access control and data classification
-
-|Format|Resource|Length|Progress|
-|---|---|---|---|
-|Official|[Great Expectations (GX Core) tutorials](https://docs.greatexpectations.io/docs/core/introduction/)||⬜|
-||[dbt Learn: Advanced Testing](https://learn.getdbt.com/catalog)||⬜|
-
----
-
-## Data Science
-
-> Turn business questions into analyses and models, and explain the results. Builds on: Python (pandas, NumPy) ✅ · SQL ✅
+- [ ] [Great Expectations (GX Core) tutorials](https://docs.greatexpectations.io/docs/core/introduction/)
 
 ### Statistics & Maths
 
-**Used in:** DS · MLE | **Topics:** probability, statistics, linear algebra, calculus
-
-- [ ] Probability: distributions, conditional probability, Bayes' rule
-- [ ] Statistics: CLT, confidence intervals, hypothesis tests, Bayesian basics
-- [ ] Linear algebra: vectors, matrices, eigenvalues, SVD
-- [ ] Calculus: derivatives, gradients, chain rule (for backprop)
-
-|Format|Resource|Length|Progress|
-|---|---|---|---|
-|Course|[Mathematics for Machine Learning and Data Science (DeepLearning.AI, Python labs)](https://www.coursera.org/specializations/mathematics-for-machine-learning-and-data-science)|3 courses|⬜|
-|Udemy|[Statistics for Data Science and Business Analysis (365 Careers)](https://www.udemy.com/course/statistics-for-data-science-and-business-analysis/)|5h|⬜|
+- [ ] [Statistics for Data Science and Business Analysis (365 Careers)](https://www.udemy.com/course/statistics-for-data-science-and-business-analysis/)
 
 ### Machine Learning
 
-**Used in:** DS · MLE | **Tools:** scikit-learn, XGBoost, LightGBM, statsmodels, matplotlib / seaborn
-
-- [ ] EDA, data cleaning, feature engineering on messy real-world data
-- [ ] Plotting in Python: matplotlib / seaborn / plotly
-- [ ] Supervised: linear and logistic regression, trees, random forests, gradient boosting
-- [ ] Unsupervised: clustering, PCA
-- [ ] Model evaluation: cross-validation, ROC-AUC / PR-AUC, calibration
-- [ ] Pitfalls: leakage, class imbalance, overfitting
-
-|Format|Resource|Length|Progress|
-|---|---|---|---|
-|Course|[Machine Learning Specialization (Andrew Ng, with labs)](https://www.coursera.org/specializations/machine-learning-introduction)|3 courses|⬜|
-||[DataTalksClub: ML Zoomcamp (free; includes a churn prediction project)](https://github.com/DataTalksClub/machine-learning-zoomcamp)||⬜|
-||[Kaggle Learn: Intermediate ML, Feature Engineering, Data Visualization](https://www.kaggle.com/learn)||⬜|
-|Udemy|[Machine Learning A-Z: ML, DL, AI with Python & R](https://www.udemy.com/course/machinelearning/)||⬜|
+- [ ] [DataTalksClub: ML Zoomcamp (free; includes a churn prediction project)](https://github.com/DataTalksClub/machine-learning-zoomcamp)
+- [ ] [Kaggle Learn](https://www.kaggle.com/learn)
+- [ ] [Machine Learning A-Z: ML, DL, AI with Python & R](https://www.udemy.com/course/machinelearning/)
 
 ### Experimentation & Causal Inference
 
-**Used in:** DS | **Tools:** statsmodels, scipy
-
-- [ ] A/B tests: power, sample size, significance
-- [ ] Variance reduction (CUPED)
-- [ ] When A/B tests break: network effects, switchback and geo tests
-- [ ] Causal basics: diff-in-diff, propensity scores, uplift modeling
-
-|Format|Resource|Length|Progress|
-|---|---|---|---|
-|Course|[Udacity: A/B Testing (by Google, with a final project)](https://www.udacity.com/course/ab-testing--ud257)||⬜|
-||[DataCamp: A/B Testing in Python](https://www.datacamp.com/courses/ab-testing-in-python)|4h|⬜|
+- [ ] [Udacity: A/B Testing (by Google, with a final project)](https://www.udacity.com/course/ab-testing--ud257)
+- [ ] [DataCamp: A/B Testing in Python](https://www.datacamp.com/courses/ab-testing-in-python)
 
 ### Business Analytics
 
-**Used in:** DS | **Topics:** churn, CLV, forecasting, segmentation
-
-- [ ] Churn prediction and retention modeling
-- [ ] Customer lifetime value (CLV)
-- [ ] Customer segmentation
-- [ ] Time-series forecasting
-
-|Format|Resource|Length|Progress|
-|---|---|---|---|
-|Course|[Kaggle Learn: Time Series](https://www.kaggle.com/learn/time-series)||⬜|
-||Churn: covered in the [ML Zoomcamp](https://github.com/DataTalksClub/machine-learning-zoomcamp) churn project||⬜|
-
----
-
-## ML Engineering
-
-> Train, ship, serve, and monitor ML and LLM systems in production
+- [ ] [Kaggle Learn: Time Series](https://www.kaggle.com/learn/time-series)
 
 ### Deep Learning
 
-**Used in:** MLE | **Tools:** PyTorch (also JAX, TensorFlow)
-
-- [ ] Backprop, optimizers, regularization, training dynamics
-- [ ] PyTorch in depth
-- [ ] Architectures: CNNs, RNNs / sequence models, Transformers, attention
-
-|Format|Resource|Length|Progress|
-|---|---|---|---|
-|Official|[PyTorch Tutorials](https://pytorch.org/tutorials/)||⬜|
-|Course|[fast.ai: Practical Deep Learning for Coders (free)](https://course.fast.ai/)|9 lessons|⬜|
-||[Deep Learning Specialization (Andrew Ng, with labs)](https://www.coursera.org/specializations/deep-learning)|5 courses|⬜|
-|Udemy|[PyTorch for Deep Learning Bootcamp (Daniel Bourke)](https://www.udemy.com/course/pytorch-for-deep-learning/)|52h|⬜|
+- [ ] [PyTorch Tutorials](https://pytorch.org/tutorials/)
+- [ ] [fast.ai: Practical Deep Learning for Coders (free)](https://course.fast.ai/)
+- [ ] [Deep Learning Specialization (Andrew Ng, with labs)](https://www.coursera.org/specializations/deep-learning)
+- [ ] [PyTorch for Deep Learning Bootcamp (Daniel Bourke)](https://www.udemy.com/course/pytorch-for-deep-learning/)
 
 ### MLOps
 
-**Used in:** MLE | **Tools:** MLflow, Weights & Biases, Kubeflow, feature stores
-
-- [ ] Experiment tracking and model registry
-- [ ] Feature stores
-- [ ] CI/CD for ML, reproducible training
-- [ ] Monitoring: data and model drift, alerting, retraining
-
-|Format|Resource|Length|Progress|
-|---|---|---|---|
-|Official|[MLflow Getting Started](https://mlflow.org/docs/latest/ml/getting-started/)||⬜|
-|Course|[DataTalksClub: MLOps Zoomcamp (free, with a final project)](https://github.com/DataTalksClub/mlops-zoomcamp)||⬜|
-||[Made With ML (free)](https://madewithml.com/)||⬜|
-|Udemy|[MLOps with AWS – Bootcamp – Zero to Hero](https://www.udemy.com/course/practical-mlops-for-data-scientists-devops-engineers-aws/)||⬜|
+- [ ] [MLflow Getting Started](https://mlflow.org/docs/latest/ml/getting-started/)
+- [ ] [DataTalksClub: MLOps Zoomcamp (free, with a final project)](https://github.com/DataTalksClub/mlops-zoomcamp)
+- [ ] [Made With ML (free)](https://madewithml.com/)
+- [ ] [MLOps with AWS – Bootcamp – Zero to Hero](https://www.udemy.com/course/practical-mlops-for-data-scientists-devops-engineers-aws/)
 
 ### Model Serving & Optimization
 
-**Used in:** MLE | **Tools:** FastAPI, vLLM, ONNX, TensorRT
-
-- [ ] Batch vs real-time serving
-- [ ] Model APIs with FastAPI
-- [ ] LLM serving with vLLM
-- [ ] Optimization: quantization, distillation, ONNX / TensorRT
-
-|Format|Resource|Length|Progress|
-|---|---|---|---|
-|Official|[FastAPI Tutorial](https://fastapi.tiangolo.com/tutorial/)||⬜|
-||[vLLM Quickstart](https://docs.vllm.ai/en/latest/getting_started/quickstart.html)||⬜|
-|Udemy|[AI Engineer Production Track: Deploy LLMs & Agents at Scale](https://www.udemy.com/course/generative-and-agentic-ai-in-production/)||⬜|
+- [ ] [FastAPI Tutorial](https://fastapi.tiangolo.com/tutorial/)
+- [ ] [vLLM Quickstart](https://docs.vllm.ai/en/latest/getting_started/quickstart.html)
+- [ ] [AI Engineer Production Track: Deploy LLMs & Agents at Scale](https://www.udemy.com/course/generative-and-agentic-ai-in-production/)
 
 ### LLMs & Generative AI
 
-**Used in:** DS · MLE | **Tools:** OpenAI / Anthropic / Bedrock / Azure OpenAI APIs, LangChain, LangGraph, pgvector, OpenSearch, Pinecone, FAISS
-
-- [ ] LLM APIs, prompting, structured output
-- [ ] RAG: chunking, embeddings, vector DBs, reranking
-- [ ] Agents and tool use (LangGraph)
-- [ ] Workflow automation (sales flows with n8n / Zapier-style tools)
-- [ ] Fine-tuning (LoRA)
-- [ ] Evaluation: LLM-as-judge, regression suites, human review loops
-
-|Format|Resource|Length|Progress|
-|---|---|---|---|
-|Official|[Hugging Face: LLM Course](https://huggingface.co/learn/llm-course)||⬜|
-||[Hugging Face: Agents Course](https://huggingface.co/learn/agents-course)||⬜|
-||[LangChain Academy: Intro to LangGraph (free)](https://academy.langchain.com/)||⬜|
-|Course|[DataTalksClub: LLM Zoomcamp (free; RAG project)](https://github.com/DataTalksClub/llm-zoomcamp)||⬜|
-||[DeepLearning.AI Short Courses (RAG, agents, evals; notebooks)](https://www.deeplearning.ai/short-courses/)||⬜|
-|Udemy|[AI Engineer Core Track: LLM Engineering, RAG, QLoRA, Agents (Ed Donner)](https://www.udemy.com/course/llm-engineering-master-ai-and-large-language-models/)||⬜|
-||[LangChain & LangGraph AI Engineer: Agents, Agentic RAG & MCP (Eden Marco)](https://www.udemy.com/course/langchain/)|20.5h|⬜|
-|Cert|[Microsoft AI-102: Azure AI Engineer](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-engineer/) (Azure OpenAI shops)||⬜|
+- [ ] [Hugging Face: Agents Course](https://huggingface.co/learn/agents-course)
+- [ ] [LangChain Academy: Intro to LangGraph (free)](https://academy.langchain.com/)
+- [ ] [DataTalksClub: LLM Zoomcamp (free; RAG project)](https://github.com/DataTalksClub/llm-zoomcamp)
+- [ ] [DeepLearning.AI Short Courses (RAG, agents, evals; notebooks)](https://www.deeplearning.ai/short-courses/)
+- [ ] [AI Engineer Core Track: LLM Engineering, RAG, QLoRA, Agents (Ed Donner)](https://www.udemy.com/course/llm-engineering-master-ai-and-large-language-models/)
+- [ ] [LangChain & LangGraph AI Engineer: Agents, Agentic RAG & MCP (Eden Marco)](https://www.udemy.com/course/langchain/)
 
 ### Research
 
-**Used in:** PhD · research-scientist roles | **Timeline:** [Phase 2 onwards](TIMELINE.md#phase-2-the-switch-to-ml-and-research-jul-2027--feb-2028)
-
-- [ ] Neural networks from scratch: backprop, language models, Transformers
 - [ ] Reproduce one paper end to end
 - [ ] Contribute to an open-source research tool
 - [ ] Join a community research project
 - [ ] Distributed training basics
-
-|Format|Resource|Length|Progress|
-|---|---|---|---|
-|Course|[Neural Networks: Zero to Hero (Karpathy, free)](https://karpathy.ai/zero-to-hero.html)||⬜|
-||[Mathematics for Machine Learning (free book)](https://mml-book.github.io/)||⬜|
-||[Dive into Deep Learning (free book, with code)](https://d2l.ai/)||⬜|
-|Project|[nanoGPT: train and fine-tune a GPT from scratch](https://github.com/karpathy/nanoGPT)||⬜|
-||[EleutherAI lm-evaluation-harness (open source, good first contributions)](https://github.com/EleutherAI/lm-evaluation-harness)||⬜|
-|Community|[Cohere Labs Open Science Community (apply online)](https://cohere.com/research)||⬜|
-||[EleutherAI (open Discord, community research)](https://www.eleuther.ai/)||⬜|
-||[Kaggle Playground Series (monthly practice competitions)](https://www.kaggle.com/competitions)||⬜|
-
----
-
-## Infrastructure & Cloud
-
-> Run all of the above in the cloud: start alongside Data Engineering and go deeper for ML Engineering
+- [ ] [EleutherAI lm-evaluation-harness (open source, good first contributions)](https://github.com/EleutherAI/lm-evaluation-harness)
+- [ ] [Cohere Labs Open Science Community (apply online)](https://cohere.com/research)
+- [ ] [EleutherAI (open Discord, community research)](https://www.eleuther.ai/)
+- [ ] [Kaggle Playground Series (monthly practice competitions)](https://www.kaggle.com/competitions)
+- [ ] [Mathematics for Machine Learning (free book)](https://mml-book.github.io/)
+- [ ] [nanoGPT: train and fine-tune a GPT from scratch](https://github.com/karpathy/nanoGPT)
 
 ### Containers & Kubernetes
 
-**Used in:** DE · MLE | **Tools:** Docker, Docker Compose, Kubernetes
-
-- [ ] Docker images, Dockerfiles, Compose
-- [ ] Kubernetes: pods, deployments, services, jobs
-
-|Format|Resource|Length|Progress|
-|---|---|---|---|
-|Official|[Docker: Get Started](https://docs.docker.com/get-started/)||⬜|
-||[Kubernetes Basics (interactive)](https://kubernetes.io/docs/tutorials/kubernetes-basics/)||⬜|
-|Udemy|[Docker for the Absolute Beginner – Hands On (browser labs)](https://www.udemy.com/course/learn-docker/)|3h|⬜|
-||[Kubernetes for the Absolute Beginners – Hands-on (browser labs)](https://www.udemy.com/course/learn-kubernetes/)|6.5h|⬜|
+- [ ] [Docker: Get Started](https://docs.docker.com/get-started/)
+- [ ] [Kubernetes Basics (interactive)](https://kubernetes.io/docs/tutorials/kubernetes-basics/)
+- [ ] [Docker for the Absolute Beginner – Hands On (browser labs)](https://www.udemy.com/course/learn-docker/)
+- [ ] [Kubernetes for the Absolute Beginners – Hands-on (browser labs)](https://www.udemy.com/course/learn-kubernetes/)
 
 ### Infrastructure as Code & CI/CD
 
-**Used in:** DE · MLE | **Tools:** Terraform, GitHub Actions | **Builds on:** Git ✅
-
-- [ ] Terraform: providers, state, modules
-- [ ] CI/CD pipelines with GitHub Actions
-
-|Format|Resource|Length|Progress|
-|---|---|---|---|
-|Official|[HashiCorp: Terraform Tutorials](https://developer.hashicorp.com/terraform/tutorials)||⬜|
-||[GitHub Skills: GitHub Actions courses (in your own repo)](https://skills.github.com/)||⬜|
-|Udemy|[HashiCorp Certified: Terraform Associate (Zeal Vora)](https://www.udemy.com/course/terraform-beginner-to-advanced/)|25.5h|⬜|
+- [ ] [HashiCorp: Terraform Tutorials](https://developer.hashicorp.com/terraform/tutorials)
+- [ ] [GitHub Skills: GitHub Actions courses (in your own repo)](https://skills.github.com/)
+- [ ] [HashiCorp Certified: Terraform Associate (Zeal Vora)](https://www.udemy.com/course/terraform-beginner-to-advanced/)
 
 ### Cloud Platforms
 
-**Used in:** DE · DS · MLE | **Tools:** AWS (S3, Glue, Redshift, SageMaker, Bedrock), Azure (ADLS, Fabric, Azure ML, Azure OpenAI), GCP (BigQuery, Vertex AI)
+- [ ] [AWS Skill Builder (labs and builder games)](https://skillbuilder.aws/)
+- [ ] [Google Cloud Skills Boost (hands-on labs)](https://www.cloudskillsboost.google/)
+- [ ] [AWS Certified Data Engineer Associate – Hands On! (Maarek & Kane)](https://www.udemy.com/course/aws-data-engineer/)
+- [ ] [AWS Certified Machine Learning Engineer Associate: Hands On! (Kane & Maarek)](https://www.udemy.com/course/aws-certified-machine-learning-engineer-associate-mla-c01/)
 
-- [ ] Learn one cloud in depth (AWS is the safest pick for AU and SG)
-- [ ] Cloud data services: storage, warehouse, ETL
-- [ ] Cloud ML services: SageMaker / Vertex AI / Azure ML
-- [ ] IAM, networking basics, cost control
+## Learning order
 
-|Format|Resource|Length|Progress|
-|---|---|---|---|
-|Official|[AWS Skill Builder (labs and builder games)](https://skillbuilder.aws/)||⬜|
-||[Google Cloud Skills Boost (hands-on labs)](https://www.cloudskillsboost.google/)||⬜|
-|Udemy|[AWS Certified Data Engineer Associate – Hands On! (Maarek & Kane)](https://www.udemy.com/course/aws-data-engineer/)|24h|⬜|
-||[AWS Certified Machine Learning Engineer Associate: Hands On! (Kane & Maarek)](https://www.udemy.com/course/aws-certified-machine-learning-engineer-associate-mla-c01/)|23.5h|⬜|
-|Cert|[AWS Certified Data Engineer – Associate](https://aws.amazon.com/certification/certified-data-engineer-associate/) (DE)||⬜|
-||[Microsoft DP-700: Fabric Data Engineer](https://learn.microsoft.com/en-us/credentials/certifications/fabric-data-engineer-associate/) (DE, pairs well with PL-300)||⬜|
-||[AWS Certified Machine Learning Engineer – Associate](https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/) (MLE, SageMaker / Bedrock are essential in AU)||⬜|
-||[Google Cloud Professional ML Engineer](https://cloud.google.com/learn/certification/machine-learning-engineer) (MLE, Vertex AI)||⬜|
+### First Kaggle competition
 
----
+- dbt Fundamentals
+- Linux shell and scripting
+- Python environments and dependencies
+- Python testing
+- Linear algebra
+- Mathematics for Machine Learning and Data Science
+- Probability
+- Machine Learning Specialization
+- Feature engineering and data leakage prevention
+- Train/test splits and accuracy
+- **Kaggle Titanic** — enter once you can train and score a baseline locally
 
-Format inspired by [amitness/learning](https://github.com/amitness/learning).
+### Research communities and UTS outreach
+
+- Research paper reading
+- Reference management
+- **Cohere Labs Open Science Community** — apply to the community and attend a reading group once you can summarise a paper
+- Join EleutherAI Discord and follow a research project
+- **UTS lab research** — contact potential supervisors with a paper summary and a baseline notebook
+
+### Kaggle Playground
+
+- Model evaluation and cross-validation
+- Tree ensembles and error analysis
+- **Kaggle Playground Series** — enter after validating a full pipeline on Titanic or a similar dataset
+
+### Research methods and advanced Kaggle competitions
+
+- Clustering and dimensionality reduction
+- Experimental design
+- Reproducible ML experiments
+- Experiment tracking
+- LaTeX
+- Scientific writing
+- Data-centric AI
+- Neural networks and backpropagation
+- PyTorch training and evaluation
+- Deep learning optimisation
+- **Kaggle Featured and Research competitions** — enter one that matches your methods and compute budget once you can reproduce a baseline
+
+### Open research contributions
+
+- Transformers, tokenisation and fine-tuning
+- GitHub pull requests and code review
+- Paper reproduction
+- Cohere Labs — offer to reproduce a result or evaluate a model in an active community project
+- **EleutherAI lm-evaluation-harness** — run an existing evaluation and submit a small test or fix
+- **EleutherAI community research** — offer a scoped evaluation or replication with a link to your results
+- SemEval and research challenges
+
+### Additional ML and AI skills
+
+- A/B testing and causal inference
+- Business analytics and forecasting
+- ML systems
+- MLflow and model registries
+- MLOps and drift monitoring
+- FastAPI
+- nanoGPT
+- vLLM and inference optimisation
+- Claude 101 completion certificate
+- AI evaluation badge
+- Retrieval-augmented generation badge
+- Fundamentals of Agents certificate
+- LangGraph and tool use
+- AI-103 Azure AI Apps and Agents Developer Associate
+
+### Parallel data engineering and cloud track
+
+- dbt Certified Developer
+- PL-300 Power BI Data Analyst Associate
+- REST APIs
+- Docker and Compose
+- GitHub Actions
+- PostgreSQL, NoSQL and object storage
+- Data warehousing and dimensional modelling
+- SnowPro Core
+- Data ingestion and CDC
+- Airflow orchestration
+- Data quality and governance
+- Spark and Databricks
+- Databricks Data Engineer Associate
+- Kafka and stream processing
+- Cloud storage, IAM and networking
+- AWS Certified Data Engineer – Associate
+- DP-700 Fabric Data Engineer
+- Kubernetes and Terraform
+- AWS Certified Machine Learning Engineer – Associate
+- Google Cloud Professional ML Engineer
